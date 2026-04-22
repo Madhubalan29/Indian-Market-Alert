@@ -1,0 +1,23 @@
+# Environment
+.env
+
+# Logs (host-mounted from Docker containers)
+logs/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+
+# IDEs
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
